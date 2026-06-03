@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Musify</title>
+
+
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+   
+
+</head>
+<style>
+    .navbar {
+    padding: 15px 40px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #00ff99 !important;
+}
+.logo{
+    font-size: 32px;
+    font-weight: 700;
+    color: #00ff99 !important;
+    text-decoration: none;
+    display: block;
+}
+
+.logo:hover{
+    color: #00ff99 !important;
+}
+/* Mobile View */
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        margin-top: 15px;
+    }
+
+    .navbar-nav .nav-item {
+        margin: 8px 0;
+    }
+
+    .nav-btn {
+        display: block;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .navbar-collapse {
+        text-align: center;
+    }
+    .play-btn {
+    background: #00ff99;
+    color: black;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.play-icon-btn {
+    color: black;   /* icon color */
+    margin-right: 8px;
+}
+  
+}
+</style>
+<body class="bg-black text-white">
+
+   <!-- Responsive Navbar -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+
+        <!-- Logo (same styling) -->
+        <a class="navbar-brand logo" href="index.html">
+            Musify
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler bg-light" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav mx-auto text-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="albums.html">Albums</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="artist.html">Artists</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Same Login Button -->
+            <button class="nav-btn"
+                onclick="window.location.href='login.html'">
+                Login
+            </button>
+
+        </div>
+    </div>
+</nav>
+
+    <!-- HERO -->
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1 style="color: white; font-weight: bold;">Feel The Music In Your Soul</h1>
+
+            <p>
+                Stream millions of songs, discover trending artists,
+                and enjoy unlimited music albums in one place.
+            </p>
+            <a href="albums.html" class="btn btn-success rounded-pill px-4">
+               Play Now
+            </a>
+
+
+        </div>
+    </div>
+<!-- FILTER SEARCH BAR -->
+<div class="filter-container" style="text-align: center; margin: 20px 0;">
+    <input type="text" id="musicFilter" onkeyup="filterMusic()" placeholder="Search for songs or artists..."  style="padding: 10px; width: 80%; max-width: 400px; border-radius: 20px; border: none; outline: none;">
+</div>
+
+   
+<!-- TRENDING -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="section-title d-flex justify-content-between align-items-center mb-4">
+            <h2 style="color: #00ff99;">Trending Songs</h2>
+            <a href="albums.html" class="text-decoration-none text-white">
+                See All
+            </a>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            <!-- CARD 1 -->
+
+            <div class="col-lg-3 col-md-4 col-sm-6 d-flex justify-content-center">
+
+                <div class="card bg-dark text-white border-0">
+
+                    <img src="majboor song picture.jfif" class="card-img-top">
+
+                    <button onclick="togglePlay1()" class="play-icon">
+                        ▶
+                    </button>
+
+                    <button onclick="downloadSong('Majboor - RaagWorld.mp3')"
+                        class="download-btn">
+                        ⬇
+                    </button>
+
+                    <div class="card-content text-center p-3">
+                        <h4>Majboor</h4>
+                    </div>
+
+                    <audio id="music-track-1"
+                        src="Majboor - RaagWorld.mp3">
+                    </audio>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="col-lg-3 col-md-4 col-sm-6 d-flex justify-content-center">
+
+                <div class="card bg-dark text-white border-0">
+
+                    <img src="main rahun.jfif" class="card-img-top">
+
+                    <button onclick="togglePlay2()" class="play-icon">
+                        ▶
+                    </button>
+
+                    <button onclick="downloadSong('Samar_Jafri_-_Main_Rahun_From_Parwarish_Original_Motion_Picture_Soundtrack_(mp3.pm).mp3')"
+                        class="download-btn">
+                        ⬇
+                    </button>
+
+                    <div class="card-content text-center p-3">
+                        <h4>Main Rahun</h4>
+                    </div>
+
+                    <audio id="music-track-2"
+                        src="Samar_Jafri_-_Main_Rahun_From_Parwarish_Original_Motion_Picture_Soundtrack_(mp3.pm).mp3">
+                    </audio>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 3 -->
+
+            <div class="col-lg-3 col-md-4 col-sm-6 d-flex justify-content-center">
+
+                <div class="card bg-dark text-white border-0">
+
+                    <img src="Khasara thumnail.jfif" class="card-img-top">
+
+                    <button onclick="togglePlay3()" class="play-icon">
+                        ▶
+                    </button>
+
+                    <button onclick="downloadSong('Khasara - RaagWorld.mp3')"
+                        class="download-btn">
+                        ⬇
+                    </button>
+
+                    <div class="card-content text-center p-3">
+                        <h4>Khasara</h4>
+                    </div>
+
+                    <audio id="music-track-3"
+                        src="Khasara - RaagWorld.mp3">
+                    </audio>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 4 -->
+
+            <div class="col-lg-3 col-md-4 col-sm-6 d-flex justify-content-center">
+
+                <div class="card bg-dark text-white border-0">
+
+                    <img src="regardless.jpg" class="card-img-top">
+
+                    <button onclick="togglePlay6()" class="play-icon">
+                        ▶
+                    </button>
+
+                    <button onclick="downloadSong('Regardless - Asim Azhar  Lyrics.mp3')"
+                        class="download-btn">
+                        ⬇
+                    </button>
+
+                    <div class="card-content text-center p-3">
+                        <h4>Regardless</h4>
+                    </div>
+
+                    <audio id="music-track-6"
+                        src="Regardless - Asim Azhar  Lyrics.mp3">
+                    </audio>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+```
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-box">
+                <h3 style="color: #00ff99;">Musify</h3>
+                <p style="color: white; font-weight: bold; font-family: Verdana, Geneva, Tahoma, sans-serif ;"> Your
+                    favorite music, anytime,
+                    anywhere.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3 style="color: #00ff99;">Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="albums.html">Albums</a>
+                <a href="artist.html">Artists</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-box">
+                <h5 style="color: #00ff99; font-size: 20px;">Company</h5>
+
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="Privacy Policy.html">Privacy Policy</a></li>
+                    <li><a href="Terms & Conditions.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3 style="color: #00ff99;">Follow Us</h3>
+                <div class="social-icons d-flex gap-3 mt-3">
+                    <a href="https://www.facebook.com/" class="social-icons"> <i class="bi bi-facebook"></i><img
+                            src="facebook icon.png"
+                            style="width: 40px; height: 35px;  align-items: center; margin-bottom: 12px; justify-content:space-between; border-radius: 80px;"
+                            alt="png"></a>
+                    <a href="https://www.instagram.com/" class="social-icons"><i class="bi bi-instagram"></i><img
+                            src="instagram icon.jfif"
+                            style="width: 40px; height: 35px; ; align-items: center; border-radius: 50px; justify-content:space-between;"
+                            alt="png"></a>
+                    <a href="https://x.com/" class="social-icons"><i class="bi bi-twitter"></i> <img
+                            src="twitter icon.png"
+                            style="width: 40px; height: 35px;  align-items: center; border-radius: 50px; justify-content:space-between;"
+                            alt="png"></a>
+                    <a href="https://www.youtube.com/" class="social-icons"><i class="bi bi-youtube"></i> <img
+                            src="youtube icon.png"
+                            style="width: 40px; height: 35px; align-items: center; border-radius: 50px; justify-content:space-between;"
+                            alt="png"></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 MusicWave. All Rights Reserved.
+        </div>
+
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+<button onclick="scrollToTop()" id="backToTopBtn" title="Go to top">↑</button>
+ <script src="script.js"></script>
+
+</body>
+
+</html>

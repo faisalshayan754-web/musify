@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musify Login</title>
+
+```
+<link rel="stylesheet" href="bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+```
+
+</head>
+
+<body class="bg-dark">
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+
+```
+<div class="card p-4" style="width:350px;">
+    <h2 class="text-center mb-4">Musify Login</h2>
+
+    <input type="text" id="username" class="form-control mb-3" placeholder="Username">
+
+    <input type="password" id="password" class="form-control mb-3" placeholder="Password">
+
+    <button onclick="login()" class="btn btn-success">
+        Login
+    </button>
+</div>
+```
+
+</div>
+
+<script>
+
+function login() {
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if(username === "admin" && password === "1234") {
+
+        localStorage.setItem("loggedIn","true");
+
+        window.location.href = "index.html";
+
+    } else {
+
+        alert("Username: admin | Password: 1234");
+
+    }
+}
+
+</script>
+
+</body>
+</html>

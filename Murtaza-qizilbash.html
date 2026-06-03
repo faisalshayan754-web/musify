@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <style>
+        body {
+            background: black;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .album-card {
+            background: #111;
+            border-radius: 20px;
+            padding: 20px;
+            transition: 0.3s;
+            text-align: center;
+            height: 100%;
+        }
+
+        .album-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px #00ff99;
+
+        }
+
+        .album-card img {
+            width: 100%;
+            height: 250px;
+
+            border-radius: 15px;
+        }
+
+        .btn-success {
+            background: #00ff99;
+            border: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        .btn-success:hover {
+            background: white;
+            color: black;
+        }
+    </style>
+    </head>
+
+    <body>
+
+        <div class="container py-5">
+
+            <h1 class="text-center mb-5" style="color:#00ff99;">
+                Murtaza Qizilbash Albums
+            </h1>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="album-card">
+
+                        <img src="hum thumnail.jfif" alt="album">
+
+                        <h3 class="mt-3" style="font-size: 20px;">Hum</h3>
+                        <button onclick="togglePlay11()" class="btn btn-success w-100">
+                            Play Album
+                        </button>
+
+                        <button onclick="downloadSong('Hum - RaagWorld.mp3')" class="download-btn">
+                            ⬇
+                        </button>
+                        <audio id="music-track-11" src="Hum - RaagWorld.mp3"></audio>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="album-card">
+
+                        <img src="bhool thumbnail.jfif" alt="album">
+
+                        <h3 class="mt-3" style="font-size: 20px;">Bhool</h3>
+                        <button onclick="togglePlay12()" class="btn btn-success w-100">
+                            Play Album
+                        </button>
+
+                        <button onclick="downloadSong('Bhool - RaagWorld.mp3')" class="download-btn">
+                            ⬇
+                        </button>
+                        <audio id="music-track-12" src="Bhool - RaagWorld.mp3"></audio>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="album-card">
+
+                        <img src="sila thumbnail.jfif" alt="album">
+
+                        <h3 class="mt-3" style="font-size: 20px;">Sila</h3>
+                        <button onclick="togglePlay13()" class="btn btn-success w-100">
+                            Play Album
+                        </button>
+
+                        <button onclick="downloadSong('Sila - RaagWorld.mp3')" class="download-btn">
+                            ⬇
+                        </button>
+                        <audio id="music-track-13" src="Sila - RaagWorld.mp3"></audio>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="album-card">
+
+                        <img src="har baar thumbnail.jfif" alt="album">
+
+                        <h3 class="mt-3" style="font-size: 20px;">Har Baar</h3>
+                        <button onclick="togglePlay14()" class="btn btn-success w-100">
+                            Play Album
+                        </button>
+
+                        <button onclick="downloadSong('Har Baar - RaagWorld.mp3')" class="download-btn">
+                            ⬇
+                        </button>
+                        <audio id="music-track-14" src="Har Baar - RaagWorld.mp3"></audio>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="album-card">
+
+                        <img src="tum thumbnail.jfif" alt="album">
+
+                        <h3 class="mt-3" style="font-size: 20px;">Tum</h3>
+                        <button onclick="togglePlay15()" class="btn btn-success w-100">
+                            Play Album
+                        </button>
+
+                        <button onclick="downloadSong('Tum - RaagWorld.mp3')" class="download-btn">
+                            ⬇
+                        </button>
+                        <audio id="music-track-15" src="Tum - RaagWorld.mp3"></audio>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="album-card">
+
+                        <img src="pyar mein thumbnail.jfif" alt="album">
+
+                        <h3 class="mt-3" style="font-size: 20px;">Pyar Mein</h3>
+                        <button onclick="togglePlay16()" class="btn btn-success w-100">
+                            Play Album
+                        </button>
+
+                        <button onclick="downloadSong('Pyaar Mein - RaagWorld.mp3')" class="download-btn">
+                            ⬇
+                        </button>
+                        <audio id="music-track-16" src="Pyaar Mein - RaagWorld.mp3"></audio>
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+            </div>
+
+        </div>
+    </body>
+
+</html>

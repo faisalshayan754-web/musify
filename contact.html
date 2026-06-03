@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Musify</title>
+
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: black;
+            color: white;
+        }
+
+        /* NAVBAR */
+        
+    .navbar {
+    padding: 15px 40px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #00ff99 !important;
+}
+.logo{
+    font-size: 32px;
+    font-weight: 700;
+    color: #00ff99 !important;
+    text-decoration: none;
+    display: block;
+}
+
+.logo:hover{
+    color: #00ff99 !important;
+}
+/* Mobile View */
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        margin-top: 15px;
+    }
+
+    .navbar-nav .nav-item {
+        margin: 8px 0;
+    }
+
+    .nav-btn {
+        display: block;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .navbar-collapse {
+        text-align: center;
+    }
+  
+}
+
+
+        /* CONTACT SECTION */
+        .contact-section {
+            padding: 80px 10%;
+        }
+
+        .contact-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .contact-title h1 {
+            font-size: 50px;
+            color: #00ff99;
+            font-weight: bold;
+        }
+
+        .contact-title p {
+            color: #ccc;
+            margin-top: 10px;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .contact-info,
+        .contact-form {
+            background: #111;
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .contact-info h2,
+        .contact-form h2 {
+            color: #00ff99;
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            margin-bottom: 20px;
+        }
+
+        .info-box h5 {
+            color: #00ff99;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 10px;
+            background: #222;
+            color: white;
+        }
+
+        .contact-form textarea {
+            height: 150px;
+            resize: none;
+        }
+
+        .send-btn {
+            background: #00ff99;
+            color: black;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .send-btn:hover {
+            background: white;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111;
+            padding: 30px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        @media(max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <!-- Responsive Navbar -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+
+        <!-- Logo (same styling) -->
+        <a class="navbar-brand logo" href="index.html">
+            Musify
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler bg-light" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav mx-auto text-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="albums.html">Albums</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="artist.html">Artists</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Same Login Button -->
+            <button class="nav-btn"
+                onclick="window.location.href='login.html'">
+                Login
+            </button>
+
+        </div>
+    </div>
+</nav>
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section">
+
+        <div class="contact-title">
+            <h1>Contact Us</h1>
+
+            <p>
+                We'd love to hear from you. Send your message and stay connected with Musify.
+            </p>
+        </div>
+
+        <div class="contact-container">
+
+            <!-- CONTACT INFO -->
+
+            <div class="contact-info">
+
+                <h2>Get In Touch</h2>
+
+                <div class="info-box">
+                    <h5>Email</h5>
+                    <p>support@musify.com</p>
+                </div>
+
+                <div class="info-box">
+                    <h5>Phone</h5>
+                    <p>+92 300 1234567</p>
+                </div>
+
+                <div class="info-box">
+                    <h5>Location</h5>
+                    <p>Karachi, Pakistan</p>
+                </div>
+
+                <div class="info-box">
+                    <h5>Working Hours</h5>
+                    <p>Mon - Sat : 9AM - 10PM</p>
+                </div>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-form">
+
+                <h2>Send Message</h2>
+
+                <form>
+
+                    <input type="text" placeholder="Your Name" required>
+
+                    <input type="email" placeholder="Your Email" required>
+
+                    <input type="text" placeholder="Subject" required>
+
+                    <textarea placeholder="Write Your Message" required></textarea>
+
+                    <button type="submit" class="send-btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+<button onclick="scrollToTop()" id="backToTopBtn" title="Go to top">↑</button>
+<script>
+document.querySelector(".contact-form form").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let email = document.querySelector('input[type="email"]').value;
+
+    let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address!");
+        return;
+    }
+
+    alert("✅ Message Submitted Succcessfully");
+
+    this.reset();
+});
+</script>
+</body>
+
+</html>

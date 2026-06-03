@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Musify</title>
+
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            background: black;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: #111;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #00ff99;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #00ff99;
+        }
+
+        .nav-btn {
+            background: #00ff99;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        /* POLICY SECTION */
+
+        .policy-section {
+            padding: 80px 10%;
+        }
+
+        .policy-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .policy-title h1 {
+            font-size: 55px;
+            color: #00ff99;
+            font-weight: bold;
+        }
+
+        .policy-title p {
+            color: #ccc;
+            margin-top: 15px;
+        }
+
+        .policy-box {
+            background: #111;
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+
+        .policy-box h2 {
+            color: #00ff99;
+            margin-bottom: 15px;
+        }
+
+        .policy-box p {
+            color: #ddd;
+            line-height: 1.9;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #111;
+            padding: 30px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        @media(max-width:768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .policy-title h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">Musify</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="albums.html">Albums</a></li>
+            <li><a href="artist.html">Artists</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+
+        <button class="nav-btn">Login</button>
+
+    </nav>
+
+    <!-- PRIVACY POLICY -->
+
+    <section class="policy-section">
+
+        <div class="policy-title">
+
+            <h1>Privacy Policy</h1>
+
+            <p>
+                Your privacy is important to us at Musify.
+            </p>
+
+        </div>
+
+        <!-- SECTION 1 -->
+
+        <div class="policy-box">
+
+            <h2>Information We Collect</h2>
+
+            <p>
+                We may collect your basic information such as your name,
+                email address, and account details when you use Musify.
+            </p>
+
+        </div>
+
+        <!-- SECTION 2 -->
+
+        <div class="policy-box">
+
+            <h2>How We Use Your Information</h2>
+
+            <p>
+                Your information helps us improve user experience,
+                provide better music recommendations, and maintain platform security.
+            </p>
+
+        </div>
+
+        <!-- SECTION 3 -->
+
+        <div class="policy-box">
+
+            <h2>Data Protection</h2>
+
+            <p>
+                Musify uses secure systems to protect your personal information
+                from unauthorized access or misuse.
+            </p>
+
+        </div>
+
+        <!-- SECTION 4 -->
+
+        <div class="policy-box">
+
+            <h2>Cookies</h2>
+
+            <p>
+                We may use cookies to improve website performance
+                and personalize your music experience.
+            </p>
+
+        </div>
+
+        <!-- SECTION 5 -->
+
+        <div class="policy-box">
+
+            <h2>Third-Party Services</h2>
+
+            <p>
+                Some services may be provided by trusted third-party partners
+                such as payment gateways and analytics providers.
+            </p>
+
+        </div>
+
+        <!-- SECTION 6 -->
+
+        <div class="policy-box">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                If you have questions regarding our privacy policy,
+                please contact us through the Musify contact page.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Musify. All Rights Reserved.
+        </p>
+
+    </footer>
+
+        <!-- BACK TO TOP BUTTON -->
+<button onclick="scrollToTop()" id="backToTopBtn" title="Go to top">↑</button>
+
+
+</body>
+
+</html>

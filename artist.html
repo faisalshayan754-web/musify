@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title style="color: #00ff99;">Musify - Artists</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="index.html">
+    <link rel="stylesheet" href="bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<style>
+    .navbar {
+    padding: 15px 40px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #00ff99 !important;
+}
+.logo{
+    font-size: 32px;
+    font-weight: 700;
+    color: #00ff99 !important;
+    text-decoration: none;
+    display: block;
+}
+
+.logo:hover{
+    color: #00ff99 !important;
+}
+/* Mobile View */
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        margin-top: 15px;
+    }
+
+    .navbar-nav .nav-item {
+        margin: 8px 0;
+    }
+
+    .nav-btn {
+        display: block;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .navbar-collapse {
+        text-align: center;
+    }
+  
+}
+</style>
+
+<body style="background-color: black;">
+
+    <!-- NAVBAR -->
+<!-- Responsive Navbar -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+
+        <!-- Logo (same styling) -->
+        <a class="navbar-brand logo" href="index.html">
+            Musify
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler bg-light" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav mx-auto text-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="albums.html">Albums</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="artist.html">Artists</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Same Login Button -->
+            <button class="nav-btn"
+                onclick="window.location.href='login.html'">
+                Login
+            </button>
+
+        </div>
+    </div>
+</nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero"> 
+        <div class="hero-content">
+            <h1 style="color: white; font-weight: bold;">Meet Your Favorite Artists</h1>
+            <p>Explore profiles of trending artists, listen to their top tracks, and follow their latest releases.</p>
+        </div>
+    </div>
+
+    <!-- ARTIST GRID -->
+    ```html
+<!-- ARTIST GRID -->
+<section>
+
+    <div class="container">
+
+        <div class="section-title text-center mb-5">
+            <h2 style="color:#00ff99;">All Artists</h2>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            <!-- ARTIST 1 -->
+
+            <div class="col-lg-4 col-md-6 col-sm-6 d-flex justify-content-center">
+
+                <div class="artist-card">
+
+                    <img src="hassan raheem picture.jfif">
+
+                    <h3 style="color:white;">Hassan Raheem</h3>
+
+                    <a href="Hassan-raheem.html"
+                        class="btn btn-success rounded-pill px-4">
+                        View Albums
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ARTIST 2 -->
+
+            <div class="col-lg-4 col-md-6 col-sm-6 d-flex justify-content-center">
+
+                <div class="artist-card">
+
+                    <img src="talha anjum picture.jfif">
+
+                    <h3 style="color:white;">Talha Anjum</h3>
+
+                    <a href="Talha-albums.html"
+                        class="btn btn-success rounded-pill px-4">
+                        View Albums
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ARTIST 3 -->
+
+            <div class="col-lg-4 col-md-6 col-sm-6 d-flex justify-content-center">
+
+                <div class="artist-card">
+
+                    <img src="Annural khalid.jfif">
+
+                    <h3 style="color:white;">Annural Khalid</h3>
+
+                    <a href="Annural-khalid.html"
+                        class="btn btn-success rounded-pill px-4">
+                        View Albums
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ARTIST 4 -->
+
+            <div class="col-lg-4 col-md-6 col-sm-6 d-flex justify-content-center">
+
+                <div class="artist-card">
+
+                    <img src="ali zafar.jpg">
+
+                    <h3 style="color:white;">Ali Zafar</h3>
+
+                    <a href="Ali-zafar.html"
+                        class="btn btn-success rounded-pill px-4">
+                        View Albums
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ARTIST 5 -->
+
+            <div class="col-lg-4 col-md-6 col-sm-6 d-flex justify-content-center">
+
+                <div class="artist-card">
+
+                    <img src="asim.jpg">
+
+                    <h3 style="color:white;">Asim Azhar</h3>
+
+                    <a href="Asim-azhar.html"
+                        class="btn btn-success rounded-pill px-4">
+                        View Albums
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ARTIST 6 -->
+
+            <div class="col-lg-4 col-md-6 col-sm-6 d-flex justify-content-center">
+
+                <div class="artist-card">
+
+                    <img src="murtaza qizilbash.jfif">
+
+                    <h3 style="color:white;">Murtaza Qizilbash</h3>
+
+                    <a href="Murtaza-qizilbash.html"
+                        class="btn btn-success rounded-pill px-4">
+                        View Albums
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+```
+
+
+        
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-box">
+                <h3 style="color: #00ff99;">Musify</h3>
+                <p style="color: white; font-weight: bold; font-family: Verdana, Geneva, Tahoma, sans-serif ;"> Your
+                    favorite music, anytime,
+                    anywhere.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3 style="color: #00ff99;">Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="albums.html">Albums</a>
+                <a href="artist.html">Artists</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-box">
+                <h5 style="color: #00ff99; font-size: 20px;">Company</h5>
+
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="Privacy Policy.html">Privacy Policy</a></li>
+                    <li><a href="Terms & Conditions.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3 style="color: #00ff99;">Follow Us</h3>
+                <div class="social-icons d-flex gap-3 mt-3">
+                    <a href="https://www.facebook.com/" class="social-icons"> <i class="bi bi-facebook"></i><img
+                            src="facebook icon.png"
+                            style="width: 40px; height: 35px;  align-items: center; margin-bottom: 12px; justify-content:space-between; border-radius: 80px;"
+                            alt="png"></a>
+                    <a href="https://www.instagram.com/" class="social-icons"><i class="bi bi-instagram"></i><img
+                            src="instagram icon.jfif"
+                            style="width: 40px; height: 35px; ; align-items: center; border-radius: 50px; justify-content:space-between;"
+                            alt="png"></a>
+                    <a href="https://x.com/" class="social-icons"><i class="bi bi-twitter"></i> <img
+                            src="twitter icon.png"
+                            style="width: 40px; height: 35px;  align-items: center; border-radius: 50px; justify-content:space-between;"
+                            alt="png"></a>
+                    <a href="https://www.youtube.com/" class="social-icons"><i class="bi bi-youtube"></i> <img
+                            src="youtube icon.png"
+                            style="width: 40px; height: 35px; align-items: center; border-radius: 50px; justify-content:space-between;"
+                            alt="png"></a>
+                </div>
+            </div>
+
+        </div>
+        
+
+        <div class="copyright">
+            © 2026 MusicWave. All Rights Reserved.
+        </div>
+
+    </footer>
+ 
+                <!-- BACK TO TOP BUTTON -->
+<button onclick="scrollToTop()" id="backToTopBtn" title="Go to top">↑</button>
+
+
+
+
+    <script src="style.js"></script>
+</body>
+
+</html>
